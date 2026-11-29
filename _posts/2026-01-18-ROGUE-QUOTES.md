@@ -2,7 +2,7 @@
 layout: single
 title:  "ROGUE QUOTES"
 date:   2026-01-18 15:25:00 -0500
-last_modified_at: 2026-02-02 14:38:00 -0500
+last_modified_at: 2026-11-29 20:49:00 -0500
 header:
     image: "/assets/images/ROGUEQUOTES/titlestripanimated.gif"
 categories: games
@@ -83,3 +83,5 @@ As for ROGUE QUOTES' feedback, it was all rather positive, with a few expected g
 
 ### What's Next?
 I don't really know what's next. I have some non-game things I've been itching to do, and I might write about them here, or I might not. Plus, there may or may not be some secret projects in the works at the moment. If those ever see the light of day, I'll be sure to write about them here.
+
+The next thing I wound up making (worth writing about on this blog, at least) was [Dong - Pong Clone](https://advance2112.github.io/blog/games/2026/07/18/Dong-Pong-Clone.html).
